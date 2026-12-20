@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "csvrepro"
+dynamic = ["version"]
+description = "Reduce raw CSV bytes while preserving a specified local reader discrepancy"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Leizhen Zhang"}]
+dependencies = []
+
+[project.optional-dependencies]
+pandas = ["pandas>=2,<4"]
+dev = ["pytest>=8", "build", "twine", "ruff"]
+
+[tool.hatch.version]
+path = "src/csvrepro/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/csvrepro"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+
+[project.scripts]
+csvrepro = "csvrepro.cli:main"
