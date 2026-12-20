@@ -36,3 +36,5 @@ csvrepro = "csvrepro.cli:main"
 [project.urls]
 Source = "https://github.com/LeizhenZhang/csvrepro"
 Issues = "https://github.com/LeizhenZhang/csvrepro/issues"
+Documentation = "https://leizhenzhang.github.io/csvrepro/"
+Changelog = "https://github.com/LeizhenZhang/csvrepro/blob/main/CHANGELOG.md"
