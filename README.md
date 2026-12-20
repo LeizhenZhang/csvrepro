@@ -28,4 +28,4 @@ The reducer uses bounded raw-byte deletion and preserves UTF-8/16/32 BOM prefixe
 
 `max_calls` bounds predicate invocations, `total_timeout` bounds the campaign, and `reader_timeout` bounds a combined old/new/predicate attempt. The last observed verified candidate is retained on budget exhaustion; a final recheck runs if budget/time remain. UNSTABLE means that final recheck failed. Version 0.1 requires POSIX `fork` so trusted local closures can run in a child with a hard timeout. Only that child is terminated; readers that spawn independent processes must manage them. Process startup/cleanup adds small overhead to wall-time limits. In-memory mutations in child callbacks do not persist in the parent. This is not a sandbox for untrusted code.
 
-Run `examples/reduce_bytes.py` for an offline synthetic failure. Local development release. License selection is pending maintainer review.
+Run `examples/reduce_bytes.py` for an offline synthetic failure. Local development release. Licensed under the MIT License. See [LICENSE](LICENSE).

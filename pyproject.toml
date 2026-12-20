@@ -7,6 +7,8 @@ name = "csvrepro"
 dynamic = ["version"]
 description = "Reduce raw CSV bytes while preserving a specified local reader discrepancy"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 authors = [{name = "Leizhen Zhang"}]
 dependencies = []
@@ -30,3 +32,7 @@ line-length = 100
 
 [project.scripts]
 csvrepro = "csvrepro.cli:main"
+
+[project.urls]
+Source = "https://github.com/LeizhenZhang/csvrepro"
+Issues = "https://github.com/LeizhenZhang/csvrepro/issues"
